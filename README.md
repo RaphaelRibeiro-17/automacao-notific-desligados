@@ -1,0 +1,1 @@
+# automacao-notific-desligados
