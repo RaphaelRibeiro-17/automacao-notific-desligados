@@ -135,5 +135,4 @@ Com `MODO_TESTE=true` no `.env`:
 
 ## 👤 Autor
 
-**Raphael Ribeiro** — Analista de Segurança da Informação  
-Grupo Carrefour Brasil
+**Raphael Ribeiro** — Consultor de Segurança da Informação  
